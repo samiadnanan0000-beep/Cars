@@ -1,0 +1,6 @@
+{
+  "name": "Driving Academy 3D",
+  "description": "Realistic 3D Android driving school simulator with UK left-hand traffic, manual clutch & automatic transmissions, 6 modes, 10 progressive levels, and offline local progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
