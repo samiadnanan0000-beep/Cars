@@ -32,6 +32,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.HelpOutline
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.CameraAlt
@@ -39,7 +40,6 @@ import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.CleaningServices
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.DirectionsCar
-import androidx.compose.material.icons.filled.HelpOutline
 import androidx.compose.material.icons.filled.Highlight
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PowerSettingsNew
@@ -271,7 +271,7 @@ fun SimulationScreen(
                                 .background(CockpitObsidian.copy(alpha = 0.78f))
                                 .testTag("sim_parts_guide_btn")
                         ) {
-                            Icon(Icons.Filled.HelpOutline, contentDescription = "Car Parts Guide", tint = EmeraldPass)
+                            Icon(Icons.AutoMirrored.Filled.HelpOutline, contentDescription = "Car Parts Guide", tint = EmeraldPass)
                         }
                     }
 
